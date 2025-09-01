@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <title>Nested Checkbox</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <h2>Nested Checkbox</h2>
+
+   <label>
+       <input type="checkbox" id="selectAll"> Select All
+   </label>
+
+   <div class="category">
+       <label>
+           <input type="checkbox" class="category-checkbox" data-category="fruits"> Fruits
+       </label>
+       <div class="items">
+           <label><input type="checkbox" class="fruit"> Apple</label>
+           <label><input type="checkbox" class="fruit"> Banana</label>
+           <label><input type="checkbox" class="fruit"> Orange</label>
+       </div>
+   </div>
+
+   <div class="category">
+       <label>
+           <input type="checkbox" class="category-checkbox" data-category="vegetables"> Vegetables
+       </label>
+       <div class="items">
+           <label><input type="checkbox" class="vegetable"> Carrot</label>
+           <label><input type="checkbox" class="vegetable"> Broccoli</label>
+           <label><input type="checkbox" class="vegetable"> Potato</label>
+       </div>
+   </div>
+
+   <script src="script.js"></script>
+</body>
+</html>
