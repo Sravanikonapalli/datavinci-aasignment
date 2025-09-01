@@ -22,7 +22,7 @@ class Header extends Component {
 
           {/* Switerzand Icon + Name */}
           <div className="brand-col">
-            <div className="brand-icon">🧡</div>
+            <img src="https://i.postimg.cc/RFhC3Dtn/2560px-Silver-fern-flag-svg.png" alt="logo" className="brand-icon"/>
             <h1 className="brand-name">Switerzand Honey Co.</h1>
           </div>
 
@@ -55,7 +55,7 @@ class Header extends Component {
 
             {/* Switerzand Icon + Name */}
             <div className="brand-col">
-              <div className="brand-icon">🧡</div>
+            <img src="https://i.postimg.cc/RFhC3Dtn/2560px-Silver-fern-flag-svg.png" alt="logo" className="brand-icon"/>
               <h1 className="brand-name">Switerzand Honey Co.</h1>
             </div>
         

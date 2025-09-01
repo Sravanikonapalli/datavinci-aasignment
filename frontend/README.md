@@ -46,4 +46,4 @@ This project implements a **responsive UI layout** based on the provided Figma d
 ------
 ## Live url
 
-[Live demo]()
+[Live demo](https://datavinci-aasignment.vercel.app/)
